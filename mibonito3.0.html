@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<title> Para mi bonito ❤️ </title>
+
+<style>
+
+.secreto{
+    position:fixed;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    cursor:pointer;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+    transition:.3s;
+    z-index:100;
+}
+
+.secreto:hover{
+    transform:scale(1.15);
+}
+
+.izquierda{
+    left:20px;
+}
+
+.derecha{
+    right:20px;
+}
+
+.arriba{
+    top:120px;
+}
+
+.abajo{
+    bottom:120px;
+}
+
+.popup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:25px;
+    width:280px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,0,0,.2);
+    z-index:1000;
+    text-align:center;
+}
+
+.cerrar{
+    position:absolute;
+    right:15px;
+    top:10px;
+    cursor:pointer;
+    font-size:20px;
+}
+
+body{
+    margin:0;
+    font-family:Georgia, serif;
+    background:linear-gradient(#ffd6e7,#fff0f5);
+    min-height:100vh;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.contenedor{
+    max-width:700px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.carta{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+h1{
+    color:#ff4d88;
+}
+
+button{
+    background:#ff4d88;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    margin-top:15px;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.oculto{
+    display:none;
+    margin-top:25px;
+}
+
+.corazon{
+    position:fixed;
+    font-size:20px;
+    animation:flotar 5s linear infinite;
+    opacity:.7;
+}
+@keyframes flotar{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+
+ul{
+    text-align:left;
+}
+
+</style>
+</head>
+
+<div id="nota1" class="popup">
+    <span onclick="cerrar('nota1')" class="cerrar">×</span>
+
+    <h3>💌</h3>
+
+    <p>
+    Me sigues poniendo nerviosa.
+    </p>
+</div>
+
+<div id="nota2" class="popup">
+    <span onclick="cerrar('nota2')" class="cerrar">×</span>
+
+    <h3>❤️</h3>
+
+    <p>
+    Por si lo olvidaste:
+    te amo muchísimo.
+    </p>
+</div>
+
+<div id="nota3" class="popup">
+    <span onclick="cerrar('nota3')" class="cerrar">×</span>
+
+    <h3>🌷</h3>
+
+    <p>
+    Me encanta escuchar tu voz.
+    </p>
+</div>
+
+<div id="nota4" class="popup">
+    <span onclick="cerrar('nota4')" class="cerrar">×</span>
+
+    <h3>⭐</h3>
+
+    <p>
+    Eres una de mis cosas favoritas.
+    </p>
+</div>
+
+<body>
+
+<div class="secreto izquierda arriba"
+onclick="mostrar('nota1')">
+💌
+</div>
+
+<div class="secreto derecha arriba"
+onclick="mostrar('nota2')">
+❤️
+</div>
+
+<div class="secreto izquierda abajo"
+onclick="mostrar('nota3')">
+🌷
+</div>
+
+<div class="secreto derecha abajo"
+onclick="mostrar('nota4')">
+⭐
+</div>
+
+<div class="contenedor">
+
+<div class="carta">
+
+<h1>❤️ Carta para ti ❤️</h1>
+
+<p>
+antes de empezar...
+</p>
+
+<p>
+quieroo que sepas algoo ❤️
+</p>
+
+<p>
+me gustas muuuuucho.
+</p>
+
+<p> 
+yyyy también queee...
+</p>
+
+<p>
+te amo demasiado aunque haya veces en las que no pueda explicarlo con palabras... a veces no en el momento
+</p>
+
+<button onclick="abrir1()">
+primer secreto ✨
+</button>
+
+<div id="s1" class="oculto">
+
+
+<button onclick="abrir2()">
+💌 cosas que probablemente no te digo suficiente o nunca te he dicho
+</button>
+
+<div id="s2" class="oculto">
+<h2>🌹 Algunas razones por las que te amo</h2>
+
+<ul>
+<li>Porque me haces reír.</li>
+<li>Por tu forma de demostrar cariño.</li>
+<liPor valorarme</li>
+<li>Amo lo ancho de tu espalda</li>
+<li>Porque me haces sentir segura.</li>
+<li>Amo tu pancita.</li>
+<liAmo tu risa.</li>
+<li>Porque me escuchas.</li>
+<li>Amoo tus abrazos</li>
+<li>Porque simplemente te amos</li>
+<li>Porque me gusta cómo me tratas.</li>
+<li>Amo tu seguridad.</li>
+<liAmo tus pelusas</li>
+<li>Porque me gusta cómo me miras.</li>
+<li>Por tu fuerza</li>
+<li>Amo que te bañes cada medio año.</li>
+<liAmo tus ronquidos.</li>
+<li>Porque me tienes confianza.</li>
+<li>Alobiusomoch</li>
+<li>Amooo el tamaño de tus manos</li>
+<li>Amo tu paciencia conmigo.</li>
+<li>Amooo tus besitos</li>
+<li>Amooo tus ojitos</li>
+<li>Por tu dedicación</li>
+<li>Porque me gusta estar contigo.</li>
+<li>Porque me haces sentir como una muñeca</li>
+<li>Porque eres tú.</li>
+<li>Amoo tu naricita</li>
+<li>Porque me das besitos de vaca.</li>
+<li>Porque sí.</li>
+<li>Por tus pasatiempos</li>
+<li>Porque siempre buscas lo mejor para nosotros.</li>
+<liPorque hueles bonito.</li>
+<li>Por tus consejos</li>
+<li>Porque te esfuerzas en ser mejor</li>
+<li>Amo tu voz.</li>
+</ul>
+
+<button onclick="abrir3()">
+🎵
+</button>
+
+</div>
+
+<div id="s3" class="oculto">
+
+<h2>¿tenemos una canción?</h2>
+
+<p>
+Intenté elegir NUESTRA canción.
+</p>
+
+<p>
+pero existe <b>Pruébame a Ti</b>.
+</p>
+
+<iframe
+style="border-radius:12px"
+src="https://open.spotify.com/embed/track/10rzSpg3kTFSr5e5tFy60A"
+width="100%"
+height="152"
+frameBorder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+<p>
+Después pensé en <b>Amor de Siempre</b>.
+</p>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6q4zA7hWKFF6wsJ64DWdwU?utm_source=generator&si=84a9f0747a0a4163" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<p>
+Y luego recordé que dices que cuando me ves piensas en <b>Sometimes</b>.
+</p>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4b0fiEZg92FBFYze5uEx0l?utm_source=generator&si=c2d2fb777e1c4665" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<p>
+peero también, cuando te veo pienso en <b>Serendipity</b>.
+</p>
+
+<iframe
+style="border-radius:12px"
+src="https://open.spotify.com/embed/track/1dS4l6xmdgEhCZTAhdOm4N"
+width="100%"
+height="152"
+frameBorder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+<p>
+aunque también suenas comooo <b>Just Dance</b> porque así es como me haces sentir cuando estamos juntos
+</p>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4YDHRtzm0OGuieCTVQjVuk?utm_source=generator&si=514cac6c32ed4431" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<p>
+Así que creo que no tenemos una sola canción, almenos no para la relación
+</p>
+
+<p>tenemos una playlist que creo irá creciendo día con díaaa ❤️</p>
+
+<button onclick="abrir4()">
+Hay algo más... 👀
+
+</button>
+
+</div>
+
+<div id="s4" class="oculto">
+
+<p>
+Eres el hombre más top que he conocido, siento como si tuvieramos una conexión que no logro comprender del todo, pero sé que va más alla de algo físico... A veces siento que no quiero tu compañía, quiero tu esencia, va más allá de simple presencia física, de tu voz, de tus manos y tu cercanía, es como una conexión primitiva como si una parte de mí, te reconociera desde antes de conocerte
+</p>
+<p>
+Quiero devorarte tal vez no de forma metaforica, deseo quedarme con cada fragmento de lo que eres, guardarte tan profundo dentro de mí, quiero guardarte en un lugar donde el tiempo no pueda alcanzarte, donde ninguna distancia pueda arrebatarnos el uno al otro
+</p>
+<p>
+Es como si tuviera hambre, hambre que no se parece al deseo. Porque el deseo se conforma con solo tocar, mientras lo que siento por tí quiere absorbee, conocer e incorporar. Quiero conocer cada rincón de tu alma y poco a poco hacerlo parte de la mía
+</p>
+<p>
+Quisiera beberme los pensamientos que te hacen sentir vulnerable. Morder cada duda que te persigue. Arrancarte el dolor con los dientes y esconderlo dentro de mí para que no vuelva a tocarte
+Tengo la necesidad de que existas tan cerca de mi corazón, hasta que ya no pueda distinguir donde termina tu nombre y donde comienxzaz el mió... Tal vez me asustas un poco, me asustas porque cada día te vuelves menos una persona y más una parte de mí
+</p>
+</div>
+
+</div>
+
+</div>
+<script>
+
+function mostrar(id){
+    document.getElementById(id).style.display = "block";
+}
+
+function cerrar(id){
+    document.getElementById(id).style.display = "none";
+}
+
+</script>
+
+<script>
+
+function abrir1(){
+document.getElementById("s1").style.display="block";
+}
+
+function abrir2(){
+document.getElementById("s2").style.display="block";
+}
+
+function abrir3(){
+document.getElementById("s3").style.display="block";
+}
+
+function abrir4(){
+document.getElementById("s4").style.display="block";
+}
+
+function mensajeFinal(){
+document.getElementById("final").style.display="block";
+crearCorazones();
+}
+
+function crearCorazones(){
+
+for(let i=0;i<25;i++){
+
+let corazon=document.createElement("div");
+
+corazon.innerHTML="❤️";
+
+corazon.classList.add("corazon");
+
+corazon.style.left=Math.random()*100+"vw";
+
+corazon.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.body.appendChild(corazon);
+}
+
+}
+
+</script>
+
+</body>
+</html>
